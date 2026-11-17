@@ -157,14 +157,14 @@ const homeHref = translatePath("/", lang);
   .nav__links {
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 22px;
     list-style: none;
   }
 
   .nav__links a {
     color: var(--text-muted);
     text-decoration: none;
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     transition: color 0.2s ease;
   }
 
@@ -182,43 +182,48 @@ const homeHref = translatePath("/", lang);
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 36px;
-    height: 36px;
-    padding: 0 10px;
-    border-radius: 8px;
-    border: 1px solid var(--border);
+    min-width: 32px;
+    height: 32px;
+    padding: 0 6px;
+    border-radius: 6px;
+    border: 1px solid transparent;
     color: var(--text-muted);
     text-decoration: none;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    transition: all 0.2s ease;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    transition:
+      color 0.2s ease,
+      background-color 0.2s ease;
   }
 
   .nav__lang:hover {
     color: var(--text);
-    border-color: var(--text-muted);
+    background: var(--bg-secondary);
   }
 
   .theme-toggle,
   .nav__burger {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
-    height: 36px;
-    border-radius: 8px;
-    border: 1px solid var(--border);
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    border: 1px solid transparent;
     background: transparent;
     color: var(--text-muted);
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition:
+      color 0.2s ease,
+      background-color 0.2s ease;
   }
 
   .theme-toggle:hover,
   .nav__burger:hover {
     color: var(--text);
-    border-color: var(--text-muted);
+    background: var(--bg-secondary);
   }
 
   .theme-icon {
