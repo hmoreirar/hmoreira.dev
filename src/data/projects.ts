@@ -6,6 +6,7 @@ import nicommerceImg from "../assets/projects/nicommerce.png";
 import jobPulseImg from "../assets/projects/job-pulse.png";
 import solarSystemImg from "../assets/projects/learning-threejs.jpg";
 import astroblogImg from "../assets/projects/astroblog.png";
+import laDespensaImg from "../assets/projects/la-despensa.webp";
 
 export interface Localized {
   es: string;
@@ -203,6 +204,26 @@ export const projects: Project[] = [
     demo: "https://climate-dashboard-one.vercel.app/",
     image: climateDashboardImg,
     icon: "gauge",
+  },
+
+  {
+    slug: "la-despensa",
+    title: "La Despensa",
+    featured: false,
+    description: {
+      es: "E-commerce gastronómico chileno sobre WordPress y WooCommerce. Catálogo con productos simples y variables, precios en CLP con IVA incluido, cupones, envío nacional y un tema hijo propio, todo levantado con Docker Compose.",
+      en: "Chilean gourmet e-commerce built on WordPress and WooCommerce. Catalog with simple and variable products, CLP prices with VAT included, coupons, nationwide shipping and a custom child theme, all running on Docker Compose.",
+    },
+    highlights: [],
+    tech: ["WordPress", "WooCommerce", "PHP", "MariaDB", "Docker", "WP-CLI"],
+    repo: "https://github.com/hmoreirar/la-despensa",
+    demo: "https://hmoreirar.github.io/la-despensa/",
+    demoNote: {
+      es: "La tienda es una demo local con Docker; el enlace abre el caso de estudio con capturas y detalles técnicos.",
+      en: "The store is a local Docker demo; the link opens the case study with screenshots and technical details.",
+    },
+    image: laDespensaImg,
+    icon: "cart",
   },
 
   {
